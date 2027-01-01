@@ -17,3 +17,7 @@ Post-deployment verification: all 219 baseline episode GUIDs remain present. Ori
 Late joiners: add their public RSS URL to the configured sources and run the workflow. For Substack, update the Feed Informer bridge and source mapping as documented in README.md. Existing listeners stay subscribed to the same aggregate URL. November episodes still available in a new source feed can be collected; episodes already removed from that source cannot be recovered automatically.
 
 See README.md for source addition instructions and listener URLs.
+
+## Global date boundary correction
+
+The collection window was expanded from Eastern Time to cover November worldwide: November 1, 2026 00:00 UTC+14 inclusive through December 1, 2026 00:00 UTC−12 exclusive. This is October 31, 2026 10:00 UTC through December 1, 2026 12:00 UTC. The existing December 1–2 collection schedule covers the final worldwide deadline. Existing cached episodes remain eligible because the window was expanded. Boundary checks verified the first included instant, the last included second, and exclusion at the final deadline. Feeds that have removed earlier episodes cannot be backfilled automatically.
